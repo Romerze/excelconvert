@@ -1,0 +1,15 @@
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.doc
+*.docx
+*.log
+web_test_result.html
+web_cuadro/
+__pycache__/
+*.pyc
+*.bat
+crear_mapeo_excel.py
+generar_cuadro_word.py
+app_cuadro_web.py

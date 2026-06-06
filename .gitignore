@@ -1,0 +1,12 @@
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.doc
+*.docx
+*.log
+web_cuadro/
+__pycache__/
+*.pyc
+*.bat
+web_test_result.html
